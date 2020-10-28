@@ -16,9 +16,11 @@ Welcome to the android-resources wiki!
 [AOSP](https://source.android.com/)
 * [Building Android](https://source.android.com/setup/build/)
 * [Building Kernels](https://source.android.com/setup/build/building-kernels#id-version)
+* [Bulding Android (Phi Innovations)](https://www.elinux.org/images/2/29/Customizing_AOSP_for_my_Device.pdf)
 
-
-
+[TWRP](https://twrp.me/about/):
+* [Build Custom TWRP Image](https://forum.xda-developers.com/showthread.php?t=1943625)
+* [Generic BoardConfig.mk (8.1)](https://android.googlesource.com/device/generic/arm64/+/refs/tags/android-8.1.0_r71/BoardConfig.mk)
 
 
 Exploitation
